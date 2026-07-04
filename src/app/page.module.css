@@ -762,6 +762,16 @@
   }
   .noticeCard {
     margin: 0 auto;
+    text-align: center;
+  }
+  .verifiedBadgeContainer {
+    margin: 0 auto 1.5rem;
+  }
+  .noticeTitle {
+    justify-content: center;
+  }
+  .noticeFooter {
+    justify-content: center;
   }
   .grid {
     grid-template-columns: 1fr;
