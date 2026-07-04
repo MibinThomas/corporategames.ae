@@ -1,18 +1,17 @@
 import type { Metadata } from "next";
-import { Manrope } from "next/font/google";
 import "./globals.css";
 
-const manrope = Manrope({
-  subsets: ["latin"],
-  weight: ["200", "300", "400", "500", "600", "700", "800"],
-  variable: "--font-manrope",
-});
-
 export const metadata: Metadata = {
-  title: "Corporate Games UAE | Owned by Sports 7 Group",
-  description: "corporategames.ae is officially owned by Sports 7 Group, a UAE-based sports events and sports management group.",
+  title: "Corporate Games UAE | Officially Owned by S7 Group",
+  description: "corporategames.ae is officially owned by S7 Group, a Dubai-based group creating culture-led experiences across sport, communities, corporates, education, lifestyle, and events.",
+  openGraph: {
+    title: "Corporate Games UAE | S7 Group",
+    description: "Official domain notice for corporategames.ae, owned by S7 Group.",
+    type: "website",
+    url: "https://corporategames.ae/",
+  },
   icons: {
-    icon: "https://sport7uae.com/wp-content/uploads/2024/05/Sport-7-logo-01-80x80.png",
+    icon: "https://s7group.ae/assets/images/s7-fav.png",
   },
 };
 
@@ -23,7 +22,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" style={{ scrollBehavior: 'smooth' }} suppressHydrationWarning>
-      <body className={manrope.variable}>
+      <body>
         {children}
       </body>
     </html>

@@ -1,71 +1,48 @@
-# Corporate Games UAE Landing Page
+# Corporate Games UAE (corporategames.ae)
 
-Official domain ownership and coming-soon landing page for **[corporategames.ae](https://corporategames.ae)**. 
-
-This website officially states that `corporategames.ae` is registered, owned, and managed by **Sports 7 Group (SPORT7)**, the premier sports events and sports facility management agency in the UAE.
+This repository contains the redesigned, premium Next.js landing page for **corporategames.ae**, confirming its official ownership under **S7 Group** (Dubai, UAE).
 
 ---
 
-## 🛠️ Tech Stack
+## ✦ Brand Reference & Philosophy
 
-- **Framework:** Next.js 15 (App Router)
-- **Language:** TypeScript
-- **Styling:** Vanilla CSS (no Tailwind, tailored design matches SPORT7 website look and feel)
-- **Features:** 
-  - Dynamic Google Fonts integration (`Manrope`)
-  - Autoplayed, muted Vimeo video background (`953544105`) showcasing sports highlights
-  - Highly responsive flex and grid layouts (Mobile, Tablet, Desktop support)
-  - Micro-interactions (hover transitions, card scale-ups, badge pulse animations)
-  - SEO optimized meta titles and descriptions
-  - Hydration suppression for third-party browser extensions (like Tag Manager)
+The design is heavily inspired by S7 Group's official digital presence (**[s7group.ae](https://s7group.ae/)**):
+* **Tagline**: *"We Create Culture. It Moves Everything We Do."*
+* **Core Pillars**: Sustainability, Sports, and Space.
+* **Aesthetic**: Premium, dark luxury theme featuring rich radial gradients (gold, indigo, and orange) and active sports video highlights.
 
 ---
 
-## 🚀 Getting Started
+## ✦ Key Features
 
-Follow these steps to run the landing page locally:
+1. **Official Domain Notice Badge**: A clean, glassmorphism confirmation card with a verified S7 Group assignment footer.
+2. **Action Video Loop Backdrop**: Embedded official S7 Group sports/community highlight video loop (`s7_video.mp4`) as the Hero background.
+3. **Infinite Marquee Text Ribbon**: Scoped CSS scrolling ribbon displaying S7 Group's core tagline in bold condensed display type.
+4. **Interactive Divisions Showcase**: Responsive grid displaying S7 Group's 7 key divisions with their official brand SVG logos (Culture & Experience, Sports Facility Management, Production House, Active, Play, Education, and Lifestyle).
+5. **Local Custom Typography**: Standard loading of premium display gothic font (**Dharma Gothic E Bold**) and geometric text font (**ITC Avant Garde Gothic Std**) via local CSS `@font-face` rules.
+6. **Fully Responsive Layout**: Adaptive breakpoints down to `320px` mobile screens including an interactive slide-in navigation drawer.
 
-### 1. Prerequisites
-Make sure you have [Node.js](https://nodejs.org/) installed (version 18.x or 20.x+ recommended).
+---
 
-### 2. Install Dependencies
-Run this command in the project root folder:
-```bash
-npm install
-```
+## ✦ Technical Framework
 
-### 3. Run the Development Server
-Launch the local server:
+* **Framework**: [Next.js](https://nextjs.org/) (App Router layout)
+* **Language**: [TypeScript](https://www.typescriptlang.org/)
+* **Styles**: Vanilla CSS & Scoped CSS Modules
+* **Fonts**: Local Web Open Fonts (OTF) placed in `/public/assets/fonts/`
+
+---
+
+## ✦ Development Commands
+
+To run the Next.js development server locally:
+
 ```bash
 npm run dev
 ```
-Open [http://localhost:3000](http://localhost:3000) in your browser to view the page.
 
-### 4. Build for Production
-Create the optimized production build:
+To compile and check the optimized production build:
+
 ```bash
 npm run build
 ```
-
----
-
-## 📂 Project Structure
-
-```
-corporategames.ae/
-├── public/
-│   └── assets/
-│       └── Sport-7-logo-03.png  # Branding logo
-└── src/
-    └── app/
-        ├── globals.css       # Global resets, color variables, stadium gradient styles
-        ├── layout.tsx        # HTML root page structure & SEO metadata
-        ├── page.module.css   # Module-scoped CSS rules for layout components
-        └── page.tsx          # Page layouts (Header, Hero with video, Notice, About, Footer)
-```
-
----
-
-## ⚖️ License and Attribution
-This project is owned and operated by **Sports 7 Group**. All rights reserved. 
-For corporate events inquiries or collaboration opportunities, contact SPORT7 through the official website: [sport7uae.com](https://sport7uae.com/).
